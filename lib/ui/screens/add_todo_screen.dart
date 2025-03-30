@@ -61,7 +61,7 @@ class _AddTodoScreenState extends State<AddTodoScreen> {
                 },
                 autovalidateMode: AutovalidateMode.onUserInteraction,
               ),
-              SizedBox(height: 8),
+              SizedBox(height: 10),
               ElevatedButton(
                 onPressed: () {
                   Todo todo = Todo(
