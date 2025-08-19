@@ -20,7 +20,7 @@ class TodoApp extends StatelessWidget {
       ),
       inputDecorationTheme: InputDecorationTheme(
         hintStyle: TextStyle(color: Colors.grey),
-        fillColor: Colors.white,
+        fillColor: Colors.blue,
         border: OutlineInputBorder(borderSide: BorderSide.none),
       ),
     );
